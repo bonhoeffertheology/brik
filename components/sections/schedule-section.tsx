@@ -11,7 +11,7 @@ export function ScheduleSection() {
   const schedules = [
     {
       id: "sch-1",
-      day: "31",
+      day: "28",
       month: "11월",
       title: "<그리스도를 따라서> 3권 번역 작업",
       dateInfo: "2026년 11월 28일 · 오전 7시",
@@ -19,7 +19,7 @@ export function ScheduleSection() {
     },
     {
       id: "sch-2",
-      day: "30",
+      day: "1",
       month: "12월",
       title: "<그리스도를 따라서> 3권 챕터 작업",
       dateInfo: "2026년 12월 1일 · 오전 11시",
@@ -27,7 +27,7 @@ export function ScheduleSection() {
     },
     {
       id: "sch-3",
-      day: "25",
+      day: "16",
       month: "12월",
       title: "<그리스도를 따라서> 3권 교정작업",
       dateInfo: "2026년 12월 16일",

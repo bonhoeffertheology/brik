@@ -12,26 +12,26 @@ export function ScheduleSection() {
     {
       id: "sch-1",
       day: "31",
-      month: "7월",
-      title: "<그리스도를 따라서> 2권 출판",
-      dateInfo: "2026년 7월 31일 · 오전 7시",
-      description: "교보문고에서 2권을 출판합니다."
+      month: "11월",
+      title: "<그리스도를 따라서> 3권 번역 작업",
+      dateInfo: "2026년 11월 28일 · 오전 7시",
+      description: "번역의 정확도를 높이는 작업."
     },
     {
       id: "sch-2",
       day: "30",
-      month: "8월",
-      title: "<그리스도를 따라서> 3권 번역 작업",
-      dateInfo: "2026년 8월 30일 · 오전 11시",
-      description: "3권 작업 후 교정가 선발 예정"
+      month: "12월",
+      title: "<그리스도를 따라서> 3권 챕터 작업",
+      dateInfo: "2026년 12월 1일 · 오전 11시",
+      description: "각 챕터 구성하기"
     },
     {
       id: "sch-3",
       day: "25",
-      month: "9월",
-      title: "<하나님과 함께>영문 번역 진행",
-      dateInfo: "2026년 9월 25일",
-      description: "아마존 출판 예정"
+      month: "12월",
+      title: "<그리스도를 따라서> 3권 교정작업",
+      dateInfo: "2026년 12월 16일",
+      description: "오탈자, 문단 구성 등 확인"
     }
   ]
 

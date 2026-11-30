@@ -16,12 +16,12 @@ const navBtnClass = "absolute top-[41%] -translate-y-1/2 z-40 px-2 md:px-4 text-
 export function PublicationsSection() {
   const books: PublicationBook[] = [
     { 
-      title: "그리스도를 따르라 (1권)", 
+      title: "그리스도를 따라서 (1권)", 
       imageSrc: "images/vol1.jpg", 
       purchaseLink: "https://product.kyobobook.co.kr/detail/S000219852719/" 
     },
     { 
-      title: "그리스도를 따르라 (2권)", 
+      title: "그리스도를 따라서 (2권)", 
       imageSrc: "images/vol2.jpg", 
       purchaseLink: "https://product.kyobobook.co.kr/detail/S000220871856" 
     },

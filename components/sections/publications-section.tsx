@@ -1,6 +1,10 @@
 "use client";
 import { useState, useRef, useEffect } from "react";
 import hero2Bg from "@/public/images/hero3.png";
+import vol1Img from "@/public/images/vol1.jpg";
+import vol2Img from "@/public/images/vol2.jpg";
+import withrImg from "@/public/images/withr.jpg";
+import withImg from "@/public/images/with.jpg";
 
 interface PublicationBook {
   title: string;
@@ -13,23 +17,23 @@ interface PublicationBook {
 const books: PublicationBook[] = [
   {
     title: "그리스도를 따라서 (1권)",
-    imageSrc: "/images/vol1.jpg",
+    imageSrc: vol1Img.src,
     purchaseLink: "https://product.kyobobook.co.kr/detail/S000219852719/",
   },
   {
     title: "그리스도를 따라서 (2권)",
-    imageSrc: "/images/vol2.jpg",
+    imageSrc: vol2Img.src,
     purchaseLink: "https://product.kyobobook.co.kr/detail/S000220871856",
   },
   {
     title: "하나님과 함께 (전면개정판)",
-    imageSrc: "/images/withr.jpg",
+    imageSrc: withrImg.src,
     purchaseLink: "https://product.kyobobook.co.kr/detail/S000220042568/",
     ebookLink: "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012896681",
   },
   {
     title: "하나님과 함께 (초판)",
-    imageSrc: "/images/with.jpg",
+    imageSrc: withImg.src,
     isOutOfPrint: true,
   },
 ];
